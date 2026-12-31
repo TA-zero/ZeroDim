@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">极暗</string>
+    <string name="acc_desc">用于自动维持极暗覆盖层</string>
+</resources>
